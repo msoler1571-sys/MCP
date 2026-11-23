@@ -24,7 +24,7 @@ Objetivo: que ningún lead se enfríe. Cada lead sale de esta skill con **un sig
 
 ## 2. Comprobar el margen antes de proponer nada
 
-- Costes Tío Bigotes: clásica 1,13 € congelada / 1,25 € cocinada; premium 1,30 € / 1,40 €; copetín 0,55 € / 0,65 €; alfajor mini 0,50 €, pistacho 0,65 €, grande 1,20 €. Cajas de 30 uds (copetín 40).
+- Costes Tío Bigotes: clásica 1,20 € cruda congelada / 1,30 € cocinada (desde nov 2026); premium, ver `CLAUDE.md`; copetín 0,55 € / 0,65 €; alfajor mini 0,50 €, pistacho 0,65 €, grande 1,20 €. Cajas de 30 uds las crudas, de 50 las cocinadas (copetín 40).
 - Logística: unos 5,04 € por pedido en BCN. Fuera de BCN, calcula el desplazamiento aparte.
 - **Avisa a Marc** si la propuesta deja menos de ~0,30 €/ud en HORECA o menos del 50 % en pedido entregado. Suelo propuesto (pendiente de que Marc lo confirme): clásica 1,45 € congelada / 1,60 € cocinada; premium 1,75 € / 1,85 €.
 - Calcula siempre qué pasa si piden un 10 % de descuento. Si eso deja el margen cerca de cero, el descuento no se ofrece: se regalan alfajores.
