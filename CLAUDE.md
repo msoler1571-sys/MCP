@@ -19,12 +19,13 @@ Memoria persistente para futuras sesiones. Actualizar aquí cada dato operativo 
 - **Profesional / congelado (cotizado):**
   - ByKoko (19/10/2026): cocinadas congeladas de 100 g, clásica 1,55 €, premium 1,75 €; cajas de 50 de un sabor; mínimo 2 cajas en BCN, 4 fuera de zona; entrega 15 €, incluida desde 10 cajas. Margen con el coste de nov 2026: 0,25 €/ud clásica (coste cocinada 1,30 €); premium, pendiente del nuevo coste.
   - Virginia / Luma, Llinars (16/10/2026): ~500 uds a 1,40 € clásica y 1,70 € premium, entrega incluida; desde el 2º pedido regular, 1,35 € y 1,65 €. **Se les sirve congelado (crudas).** Con el coste de nov 2026 (1,20 €) la clásica deja 0,20 → 0,15 €/ud antes de la entrega en Llinars; premium, pendiente del nuevo coste.
+  - **Regla de Marc (23/11/2026):** a los clientes se les sube lo mismo que sube el proveedor: +0,07 €/ud en crudas y +0,05 €/ud en cocinadas.
   - **Coste de compra (Tío Bigotes), desde nov 2026 (subida de precios a franquiciados y clientes):** clásica cruda congelada 1,20 €, cocinada congelada 1,30 €. Antes: 1,13 / 1,25. Premium: pendiente de confirmar el nuevo coste (antes 1,30 cruda / 1,40 cocinada).
   - Cajas: crudas congeladas en cajas de 30; cocinadas congeladas en cajas de 50 (manual de Palo, sep 2026, y cotización a ByKoko). La ficha de costes de Drive dice 30 para todo: está desactualizada en las cocinadas.
 
 ## Clientes y datos reales
 
-- **Per Tutti (Balbi), HORECA:** 3 cajas de clásicas a 1,35 € casi cada semana (ene–abr 2026): 121,50 € por pedido, 19,80 € de margen bruto (16,3 %).
+- **Per Tutti (Balbi), HORECA:** 3 cajas de clásicas casi cada semana. Hasta el 13/11/2026 a 1,35 €/ud (121,50 € por pedido). **Desde el 23/11/2026, 1,42 €/ud** (127,80 € + IVA por 3 cajas; margen 0,22 €/ud con coste 1,20). Albaranes en Drive, carpeta "Albaranes — PerTutti" (doc y PDF); último: **027** (23/11/2026: carne suave, pollo suave, jamón y queso).
 - **Pangea:** activo (campaña). **Otto:** en prueba. **Nomad:** no encajaron.
 - Logística estimada: 5,04 € por pedido (Tabla maestra de márgenes).
 - El diario de ventas no tiene registros desde abril 2026.
