@@ -47,6 +47,14 @@ El surtido se decide por canal y por plaza; nunca se copia el reparto de otro ca
 - En Palo, el pack de 6 tuvo cero ventas en todo el fin de semana (septiembre 2026).
 - Oficinas: sin datos de sabores todavía.
 
+## Estrategia y verticales (confirmado por Marc, 2/12/2026)
+
+- **Dos carriles.** Carril A, Two Bites directo: lo lleva Marc (oficinas, coworkings, cantinas, HORECA local, bodas, eventos, campings sueltos). Entrega propia si queda cerca; si queda lejos, logística de frío externa que paga el cliente. Carril B, con Tío Bigotes: **solo** cuando el cliente da volumen que beneficia a ambos y hace falta TB como pulmón financiero y gestor logístico (colectividades de empresa tipo Serunion, grupos grandes). Marc cobra comisión (0,07 €/ud en Serunion).
+- **Campings:** vertical prioritaria para 2027; vender dic–feb (Semana Santa 2027 a finales de marzo). Feedback de Camping Estrella de Mar (Romina, 2026): la caprese le gustó mucho (no la hacen); no cambia sus empanadas caseras; se nota el aspecto de fábrica (sello de sabores); alfajores sin salida con público español y miedo a la merma. Entrar como complemento (caprese y veggie), sin alfajores.
+- **Chiringuitos:** probar poco; trabajan con mucho margen y el precio no les deja.
+- **Conversión del pipeline (2/12/2026):** HORECA visitado 50 %, bodas 21 %, cantinas 13 %, oficinas 12 %, catering y agencias 5 %, eventos 3 %. Lo presencial convierte; el email en frío a agencias, casi no.
+- Mapa visual (artifact): https://claude.ai/artifact/HKTXUKoUUZR4bpCtDLqn5d
+
 ## Fuentes en Drive
 
 - "TARIFAS DE VENTA HORECA (CAFETERÍAS/TIENDAS)", "PRECIOS A CAFETERÍAS", "COSTES UNITARIOS DE COMPRA (TIO BIGOTES)" (30 uds/caja clásica y premium, 40 copetín).
