@@ -42,7 +42,7 @@ Memoria persistente para futuras sesiones: producto, precios y reglas. Actualiza
 - **Profesional / congelado (cotizaciones de oct 2026; la tarifa oficial es «Tarifa Two Bites 2026-27», en Drive):**
   - ByKoko (19/10/2026): clásica 1,55 €, premium 1,75 €; cajas de un sabor; mínimo 2 cajas en BCN, 4 fuera de zona; entrega 15 €, incluida desde 10 cajas.
   - Virginia / Luma, Llinars (16/10/2026): ~500 uds a 1,40 € clásica y 1,70 € premium, entrega incluida; desde el 2º pedido regular, 1,35 € y 1,65 €.
-  - Coste de compra (Tío Bigotes): clásica 1,13 € congelada / 1,25 € cocinada; premium 1,30 € / 1,40 €. **Albarán IAV 263344 (4/12/2026): clásica cocinada a 65 € la caja de 50 (1,30 €/ud) y 1,30 € la unidad suelta; alfajor mini 0,50 €.** A 1,35 € la clásica cocinada deja solo 0,10 €/ud.
+  - **Coste de compra (Tío Bigotes), propuesta del 26/11/2026, sin IVA:** clásica 1,20 € congelada / 1,30 € cocinada; premium 1,40 € / 1,50 € (antes 1,13 / 1,25 y 1,30 / 1,40). La cocinada viene en caja de 50 a 65 € (albarán IAV 263344, 4/12/2026). Sin actualizar desde la propuesta del 2/10/2025: copetín 0,55 € congelado / 0,65 € cocinado (caja de 40), alfajor grande 1,20 € (caja de 80), mini 0,50 € (caja de 200), mini pistacho 0,65 € (caja de 30), pizza fugazzeta rellena 44 € la caja de 2, pizza a la piedra 39 € la caja de 20. A 1,35 € la clásica cocinada deja solo 0,05 €/ud.
   - Cajas según las fichas técnicas: cruda 30 uds, cocinada 50 uds. Las "cajas de 50" que se le dijeron a ByKoko cuadran si su producto es la cocinada.
 
 ## Presupuestos
