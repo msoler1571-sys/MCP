@@ -57,6 +57,11 @@ Marc quiere que este chat y «Seguimiento Pipeline Two Bites» del PC sepan lo q
 
 - Numeración: el último presupuesto conocido es el **036** (bares ETSEIB y ETSAB, 23/11/2026; hecho en el PC). En Drive solo llegan hasta el 027 (Mas Vidrier, 3/11), porque la copia es de ese día. Antes de numerar el siguiente, mira el chat del PC y Gmail (ver «Sincronización con el chat del PC»). Plantilla: Presupuesto_Fundacio_Eina.docx (nº 022).
 
+## Diseño y marca
+
+- Olivia diseñó el logo y Marc le consulta lo de diseño. Su criterio (10/12/2026): diseños sencillos. En los carteles de madera, nada de letra gorda como la del logo; se usa letra de cartel condensada (Bebas Neue).
+- Carteles de madera de sabores (grabado láser, ~11,5 × 11,5 cm, 2,50 € + IVA/ud vía Pamela): en Drive → 05 Marketing y contenido → «Carteles de sabores (madera)». Para grabar, el muñeco del logo va engrosado a ~0,4 mm: el original tiene líneas de 0,10–0,14 mm y el láser no las graba bien en madera.
+
 ## Leads
 
 - El estado de cada lead está en el **Pipeline** (ver «Seguimiento comercial»). Aquí no se duplica.
