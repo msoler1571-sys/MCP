@@ -7,22 +7,22 @@
  @page { size: A4; margin: 0; }
  * { box-sizing: border-box; }
  html, body { margin: 0; padding: 0; background: #fff; color: #000; font-family: Arial, Helvetica, sans-serif; font-size: 10.5pt; line-height: 1.35; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
- .page { width: 210mm; height: 296mm; padding: 14mm 22mm 0 24mm; position: relative; overflow: hidden; }
+ .page { width: 210mm; height: 296mm; padding: 12mm 20mm 0 22mm; position: relative; overflow: hidden; }
  .top { display: flex; justify-content: space-between; align-items: flex-start; }
  .top img { width: 62mm; height: auto; margin-left: -3mm; }
  .top h1 { font-size: 24pt; margin: 6mm 4mm 0 0; font-weight: 700; }
- .emisor { margin-top: 10mm; margin-left: 2mm; }
- .bloque { display: flex; justify-content: space-between; margin-top: 10mm; }
+ .emisor { margin-top: 6mm; margin-left: 2mm; }
+ .bloque { display: flex; justify-content: space-between; margin-top: 7mm; }
  .bloque h2 { font-size: 13pt; margin: 0 0 4mm; }
  .datos p, .num p { margin: 0 0 1.2mm; }
  .num { padding-top: 9mm; min-width: 48mm; }
- table { width: 100%; border-collapse: collapse; margin-top: 12mm; }
- th, td { border: 0.8pt solid #000; padding: 2.2mm 2mm; }
+ table { width: 100%; border-collapse: collapse; margin-top: 8mm; }
+ th, td { border: 0.8pt solid #000; padding: 2mm 2mm; }
  th { background: #f4cccc; font-weight: 700; text-align: center; }
  td.c { text-align: center; white-space: nowrap; }
  td.r { text-align: right; }
  .total td { font-weight: 700; padding: 3mm 2mm; }
- .pie { display: flex; justify-content: space-between; margin-top: 12mm; gap: 10mm; }
+ .pie { display: flex; justify-content: space-between; margin-top: 9mm; gap: 10mm; }
  .pie div { width: 50%; }
  .pie p { margin: 0 0 1mm; }
 </style>
@@ -57,14 +57,14 @@
   </div>
  </div>
  <table>
-  <tr><th style="width:13%">Código</th><th style="width:47%">Descripción</th><th>Cantidad</th><th>Precio unitario</th><th>Importe</th></tr>
+  <tr><th style="width:11%">Código</th><th style="width:55%">Descripción</th><th>Cantidad</th><th>Precio unitario</th><th>Importe</th></tr>
   <tr><td class="c">TB-01</td><td>Empanada carne suave cruda congelada (100&nbsp;g)</td><td class="c">5</td><td class="c">1,50€</td><td class="c">7,50€</td></tr>
   <tr><td class="c">TB-04</td><td>Empanada pollo cruda congelada (100&nbsp;g)</td><td class="c">5</td><td class="c">1,50€</td><td class="c">7,50€</td></tr>
   <tr><td class="c">TB-07</td><td>Empanada jamón y queso cruda congelada (100&nbsp;g)</td><td class="c">5</td><td class="c">1,50€</td><td class="c">7,50€</td></tr>
   <tr><td class="c">TB-14</td><td>Empanada atún cruda congelada (100&nbsp;g)</td><td class="c">5</td><td class="c">1,50€</td><td class="c">7,50€</td></tr>
   <tr><td class="c">TB-13</td><td>Empanada caprese cruda congelada (100&nbsp;g)</td><td class="c">5</td><td class="c">1,50€</td><td class="c">7,50€</td></tr>
   <tr><td class="c">TB-12</td><td>Empanada espinaca y queso cruda congelada (100&nbsp;g)</td><td class="c">5</td><td class="c">1,50€</td><td class="c">7,50€</td></tr>
-  <tr><td class="c">ENV</td><td>Entrega en la cafetería de Camins (14/12/2026), incluida</td><td class="c">1</td><td class="c">0,00€</td><td class="c">0,00€</td></tr>
+  <tr><td class="c">ENV</td><td>Entrega en Camins (14/12/2026), incluida</td><td class="c">1</td><td class="c">0,00€</td><td class="c">0,00€</td></tr>
   <tr><td colspan="4" class="r">Base imponible</td><td class="c">45,00€</td></tr>
   <tr><td colspan="4" class="r">IVA 10%</td><td class="c">4,50€</td></tr>
   <tr class="total"><td colspan="4">TOTAL</td><td class="c">49,50€</td></tr>
@@ -76,7 +76,7 @@
   </div>
   <div>
    <p>Observaciones:</p>
-   <p>Primer pedido: 30 empanadas argentinas crudas y congeladas (5 de cada sabor), entregadas el 14/12/2026. Conservar a −18 °C; hornear sin descongelar.</p>
+   <p>Primer pedido: 30 empanadas argentinas crudas y congeladas (5 de cada sabor), entregadas el 14/12/2026.</p>
   </div>
  </div>
 </div>
