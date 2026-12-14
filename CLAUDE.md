@@ -51,6 +51,7 @@ Marc quiere que este chat y «Seguimiento Pipeline Two Bites» del PC sepan lo q
 - **Facturas:** forma de pago «el día de la entrega: en efectivo, con tarjeta o por transferencia», siempre con el IBAN de Marc (está en la factura H-0004 de Drive y en la H/0008 de `facturas/`). Con muchas líneas, revisar que el pie no se corte: la página es fija de una hoja.
 - Marc no quiere condiciones invasivas: nada de penalizaciones ni plazos de pago impuestos; factura por pedido o mensual, como prefiera el cliente.
 - **Descuentos:** como máximo un 10 % o regalar alfajores. Nunca descuentos grandes (rechazó un 50 % el primer viernes).
+- **Recomendaciones (desde el 14/12/2026, primer caso Ramiro):** por cada cliente nuevo que haga un pedido diciendo que va de parte de alguien, quien recomienda tiene un 10 % de descuento en su próximo pedido. Se aplica cuando el pedido del recomendado ya está entregado y pagado.
 - **Pedidos recurrentes:** dos modalidades — semana a semana sin compromiso a precio normal, o mes completo pagado por adelantado con un 5 % de descuento. Sin permanencia en ninguna.
 - **Chimichurri:** no se incluye en los pedidos entregados.
 - Maquetación: ninguna sección puede quedar partida entre dos páginas; si no cabe, pasa entera a la siguiente.
